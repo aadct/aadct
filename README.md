@@ -11,6 +11,7 @@ Building small, verifiable systems tools, reproducible benchmarks, and VelaOS wa
 | [syscallseal](https://github.com/aadct/syscallseal) | C, Python, Linux | Rootless Landlock + `seccomp-unotify` capability manifests, `v1 -> v2` diffs, and pause-on-escalation wrapper for npm/PyPI install scripts. |
 | [switchyard](https://github.com/aadct/switchyard) | Blood 0.0.25, HTML | Loopback TCP/HTTP chaos proxy with a live railway-interlocking web panel ([demo](https://aadct.github.io/switchyard/)). Pre-alpha, local-dev only, no TLS. |
 | [qr2953](https://github.com/aadct/qr2953) | Blood 0.0.25, Rust, Zig, WASM | Reproducible freestanding WebAssembly size & speed benchmark targeting the 2,953-byte QR v40-L limit ([demo](https://aadct.github.io/qr2953/)). |
+| [android_transcribe_app](https://github.com/aadct/android_transcribe_app) | Rust, Java, `transcribe.cpp` | Offline Android voice keyboard, live subtitles & synced word-seek recorder with `GigaAM-v4 E2E` (RU/EN), ~10 MB APK, zero `INTERNET` permission (`MIT`). |
 | [pdf-scan-cleaner](https://github.com/aadct/pdf-scan-cleaner) | Python, OpenCV | MIT-licensed CLI to whiten scanned PDFs and remove colored pen/pencil marks. |
 | [cicada3301-lp2-exclusions](https://github.com/aadct/cicada3301-lp2-exclusions) | Python | Reproducible LP2 exclusion sweeps and negative/exploratory results submitted to community research ledgers. |
 
